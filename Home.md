@@ -1,7 +1,7 @@
 `@yuigoto/abst`
 ===============
 
-> Exposes abstract interfaces/classes for general use and standardization of object types and other utilities.
+> Exposes abstract-like ES7 interfaces/classes for general use and standardization of object types and other utilities.
 
 Using
 -----
