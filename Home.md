@@ -23,3 +23,8 @@ export class LocalStore extends AbstractStore {
 ```
 
 For more information about the available abstract classes, see the menu.
+
+> **IMPORTANT**:
+> 
+> Constructors are documented for reference only, you **must** extend the classes for them to properly work.
+
