@@ -9,6 +9,7 @@
   * [AbstractSingleton][AbstractSingleton]
   * [AbstractStore][AbstractStore]
   * [AbstractValidation][AbstractValidation]
+- **[Examples](https://github.com/yuigoto/abst/wiki/Examples)**
 
 [>]: ----------------------------------------------------------------------
 
